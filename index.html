@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@200;300&amp;display=swap">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Agencia de Viagens</title>
+</head>
+
+<body>
+    <header class="topo">
+        <div class="secao-topo largura-limitada">
+            <img class="topo-img" src="/imagens/local-logo.png" alt="local-logo">
+            <p class="texto-destaque">Agência de Viagens</p>
+        </div>
+    </header>
+    <main>
+        <section class="secao-banner">
+
+            <div class="secao-form-conteudo largura-limitada">
+
+                <div class="secao-form-destaque largura-limitada">
+                    <img class="secao-form-destaque-icone" src="/imagens/aviao.png" alt="aviao">
+                    <h1>Solicite um orçamento</h1>
+                </div>
+
+                <div class="secao-form largura-limitada">
+
+                    <h2>Informe seus dados</h2>
+
+                    <form class="formulario"
+                        action="https://www.devmedia.com.br/codigos/missao/front-end/agencia-de-viagens/" method="post">
+
+                        <label for="">Nome</label>
+                        <input type="text" name="nome" required placeholder="Nome completo">
+
+
+
+                        <label for="">Email</label>
+                        <input type="email" name="email" required placeholder="Email para contato">
+
+
+
+                        <label for="">Telefone</label>
+                        <input type="tel" name="Telefone" required placeholder="(xx) xxxxx-xxxx">
+
+
+                        <div class="form-data">
+                            <div>
+                                <label for="">Data da ida</label>
+                                <input type="date" name="data">
+                            </div>
+
+                            <div>
+                                <label for="">Data da volta</label>
+                                <input type="date" name="data">
+                            </div>
+
+                        </div>
+
+                        <div class="form-select">
+                            <div>
+                                <label for="">Origem</label>
+                                <select name="" id="">
+                                    <option value="">Partindo de</option>
+                                    <option value="AC">Acre</option>
+                                    <option value="al">Alagoas</option>
+                                    <option value="AP">Amapá</option>
+                                    <option value="AM">Amazonas</option>
+                                    <option value="BA">Bahia</option>
+                                    <option value="CE">Ceará</option>
+                                    <option value="DF">Distrito Federal</option>
+                                    <option value="ES">Espírito Santos</option>
+                                    <option value="GO">Goiás</option>
+                                    <option value="MA">Maranhão</option>
+                                    <option value="MT">Mato Groso</option>
+                                    <option value="MS">Mato Groso do Sul</option>
+                                    <option value="MG">Minas Gerais</option>
+                                    <option value="PA">Pará</option>
+                                    <option value="PB">Paraíba</option>
+                                    <option value="PR">Paraná</option>
+                                    <option value="PE">Pernabuco</option>
+                                    <option value="PI">Piauí</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="RN">Rio Grande do Norte</option>
+                                    <option value="RS">Rio Grande do Sul</option>
+                                    <option value="RO">Rondônia</option>
+                                    <option value="RR">Roraima</option>
+                                    <option value="SC">Santa Catarina</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="SE">Sergipe</option>
+                                    <option value="TO">Tocantins</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="">Destino</label>
+                                <select name="" id="">
+                                    <option value="">Indo para</option>
+                                    <option value="AC">Acre</option>
+                                    <option value="al">Alagoas</option>
+                                    <option value="AP">Amapá</option>
+                                    <option value="AM">Amazonas</option>
+                                    <option value="BA">Bahia</option>
+                                    <option value="CE">Ceará</option>
+                                    <option value="DF">Distrito Federal</option>
+                                    <option value="ES">Espírito Santos</option>
+                                    <option value="GO">Goiás</option>
+                                    <option value="MA">Maranhão</option>
+                                    <option value="MT">Mato Groso</option>
+                                    <option value="MS">Mato Groso do Sul</option>
+                                    <option value="MG">Minas Gerais</option>
+                                    <option value="PA">Pará</option>
+                                    <option value="PB">Paraíba</option>
+                                    <option value="PR">Paraná</option>
+                                    <option value="PE">Pernabuco</option>
+                                    <option value="PI">Piauí</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="RN">Rio Grande do Norte</option>
+                                    <option value="RS">Rio Grande do Sul</option>
+                                    <option value="RO">Rondônia</option>
+                                    <option value="RR">Roraima</option>
+                                    <option value="SC">Santa Catarina</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="SE">Sergipe</option>
+                                    <option value="TO">Tocantins</option>
+
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-selecao">
+                            <h3 class="indetificador">Quarto com cama infantil?</h3>
+
+                            <div class="form-indetificador">
+                                <div class="form-indetificador-conteudo">
+                                    <input class="radio" type="radio" name="escolha" id="infantil-sim" value="Sim">
+                                    <label for="infantil-sim">Sim</label>
+                                </div>
+
+                                <div class="form-indetificador-conteudo">
+                                    <input class="radio" type="radio" name="escolha" id="infantil-nao" value="Nao">
+                                    <label for="infantil-nao">Não</label>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+
+                        <div class="">
+                            <h3 class="indetificador">Preferência de hospedagem</h3>
+
+                            <div class="form-indetificador-checkbox">
+                                <div class="form-indetificador-conteudo-check">
+                                    <input class="checkbox" type="checkbox" name="preferecia[]" id="piscina"
+                                        value="piscina" checked>
+                                    <label for="piscina">Piscina</label>
+                                </div>
+
+                                <div class="form-indetificador-conteudo-check">
+                                    <input class="checkbox" type="checkbox" name="preferecia[]" id="wi-fi"
+                                        value="wi-fi">
+                                    <label for="wi-fi">Wi-Fi</label>
+                                </div>
+
+                                <div class="form-indetificador-conteudo-check">
+                                    <input class="checkbox" type="checkbox" name="preferecia[]" id="garagem"
+                                        value="Garagem">
+                                    <label for="garagem">Garagem</label>
+                                </div>
+
+                                <div class="form-indetificador-conteudo-check">
+                                    <input class="checkbox" type="checkbox" name="preferecia[]" id="suite"
+                                        value="suite">
+                                    <label for="suite">Suite</label>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <button class="botao" type="submit">Solicitar orçamento</button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="secao-oferta largura-limitada">
+
+            <h2 class="secao-oferta-titulo">Ofertas</h2>
+            <h3 class="secao-oferta-subtitulo">Com até <span class="secao-oferta-destaque">50%</span> de desconto.</h3>
+
+            <div class="secao-oferta-conteudo">
+
+                <div class="secao-oferta-conteudo-imagem-destaque">
+                    <figure class="secao-oferta-conteudo-img-destaque">
+                        <img class="secao-oferta-conteudo-img" src="/imagens/rio.jpg" alt="Rio de Janeiro">
+                        <figcaption class="secao-oferta-legenda">Rio de Janeiro</figcaption>
+                    </figure>
+                </div>
+
+                <div class="secao-oferta-conteudo-imagem">
+
+                    <figure class="secao-oferta-imagem">
+                        <img class="secao-oferta-conteudo-imagem-img" src="/imagens/manaus.jpg" alt="Manaus">
+                        <figcaption class="secao-oferta-legenda">Manaus</figcaption>
+                    </figure>
+
+                    <figure class="secao-oferta-imagem">
+                        <img class="secao-oferta-conteudo-imagem-img" src="/imagens/niteroi.jpg" alt="Rio de Janeiro">
+                        <figcaption class="secao-oferta-legenda">Rio de Janeiro</figcaption>
+                    </figure>
+
+                    <figure class="secao-oferta-imagem">
+                        <img class="secao-oferta-conteudo-imagem-img" src="/imagens/saopaulo.jpg" alt="São paulo">
+                        <figcaption class="secao-oferta-legenda">São Paulo</figcaption>
+                    </figure>
+
+                    <figure class="secao-oferta-imagem">
+                        <img class="secao-oferta-conteudo-imagem-img" src="/imagens/maranhao.jpg" alt="Maranhão">
+                        <figcaption class="secao-oferta-legenda">Maranhão</figcaption>
+                    </figure>
+
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="secao-anucio largura-limitada">
+            <h2 class="secao-anucio_titulo">Explore a Natureza</h2>
+            <h3 class="secao-anucio_subtitulo">Viaje conosco e veja o melhor que a natureza tem a oferecer.</h3>
+
+            <div class="secao-anucio-conteudo">
+                <div class="secao-anucio-conteudo-imagens">
+
+                    <figure class="secao-anucio-imagem">
+                        <img class="secao-anucio-imagem-img" src="/imagens/lencol.jpg" alt="Lencoes Maranhenses">
+                    </figure>
+
+                    <div class="secao-anucio-conteudo-texto">
+                        <h3 class="secao-anucio-conteudo-texto-subtitulo">Lencois Maranhenses</h3>
+                        <p>Ida e Volta a partir de R$79</p>
+                    </div>
+
+                </div>
+
+                <div class="secao-anucio-conteudo-imagens">
+
+                    <figure class="secao-anucio-imagem">
+                        <img class="secao-anucio-imagem-img" src="/imagens/goias.jpg" alt="Goiás">
+                    </figure>
+
+
+                    <div class="secao-anucio-conteudo-texto">
+                        <h3 class="secao-anucio-conteudo-texto-subtitulo">Cachoeira Santa Bárbara, Brasil</h3>
+                        <p>Ida e Volta a partir de R$139</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="rodape">
+        <section class="secao-rodape largura-limitada">
+            <div class="secao-rodape-conteudo">
+
+                <h3>Contato</h3>
+                <div class="secao-rodape-imagem">
+                    <img src="/imagens/local.png" alt="icone do local">
+                    <span class="secao-rodape-texto">Rio de Janeiro, RJ</span>
+                </div>
+
+                <div class="secao-rodape-imagem">
+                    <img src="/imagens/telefone.png" alt="icone telefone">
+                    <span class="secao-rodape-texto">Telefone: (11) 9999-9999</span>
+                </div>
+
+                <div class="secao-rodape-imagem">
+                    <img src="/imagens/email.png" alt="icone do Email">
+                    <span class="secao-rodape-texto">Email: contato@agencia.com.br</span>
+                </div>
+
+            </div>
+
+            <div class="secao-rodape-conteudo">
+                <h3>Nossas Redes Sociais</h3>
+                <div class="secao-rodape-imagem">
+                    <img src="/imagens/fb.png" alt="icone Facebook">
+                    <span class="secao-rodape-texto">/AgenciaDeViagem</span>
+                </div>
+
+                <div class="secao-rodape-imagem">
+                    <img src="/imagens/ig.png" alt="icone Instagran">
+                    <span class="secao-rodape-texto">@AgenciaDeViagem</span>
+                </div>
+
+                <div class="secao-rodape-imagem">
+                    <img src="/imagens/tt.png" alt="icone do Twitter">
+                    <span class="secao-rodape-texto">@AgenciaDeViagem</span>
+                </div>
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>
